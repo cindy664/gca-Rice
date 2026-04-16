@@ -1,4 +1,124 @@
-{
-"secondaryBrandColor":"#ffb300",
-"primaryBrandColor":"#000000",
-} 
+[
+  {
+    "item": "home",
+    "schoolname": "Rice University",
+    "abbreviation": "Rice",
+    "genericProgramName": "The Global Career Accelerator",
+    "secondaryBrandColor": null,
+    "primaryBrandColor": null,
+    "buttonColor": null,
+    "buttonTextColor": null,
+    "logo": null,
+    "cobranded_logo": null,
+    "partner_id": "0014T00000FmtXTQAZ",
+    "programName": "Rice Global Career Accelerator",
+    "termsandConditionsPolicy": null,
+    "registrationMessage": "Registration is now open.",
+    "credits": null,
+    "startDate": null,
+    "endDate": null
+  },
+  {
+    "item": "about",
+    "schoolname": "Rice University",
+    "genericProgramName": "The Global Career Accelerator",
+    "schoolFullAddress": null,
+    "abbreviation": "Rice",
+    "phone": "(832) 658-2893",
+    "credits": null,
+    "programFee": null,
+    "seasonYear": null,
+    "term": "Summer",
+    "season": "Summer",
+    "registrationMessage": "Registration is now open."
+  },
+  {
+    "item": "explore-tracks",
+    "credits": null,
+    "abbreviation": "Rice",
+    "registrationMessage": "Registration is now open."
+  },
+  {
+    "item": "digital-marketing",
+    "schoolname": "Rice University",
+    "trackTitle": "Digital Marketing Track",
+    "credits": null,
+    "abbreviation": "Rice",
+    "registrationMessage": "Registration is now open.",
+    "seasonYear1": null,
+    "seasonYear2": "Fall 2026",
+    "term1StartDate": null,
+    "term1EndDate": null,
+    "term2StartDate": null,
+    "term2EndDate": null
+  },
+  {
+    "item": "coding-for-web",
+    "schoolname": "Rice University",
+    "trackTitle": "Web Development for Everyone Track",
+    "credits": null,
+    "abbreviation": "Rice",
+    "registrationMessage": "Registration is now open.",
+    "seasonYear1": null,
+    "seasonYear2": "Fall 2026",
+    "term1StartDate": null,
+    "term1EndDate": null,
+    "term2StartDate": null,
+    "term2EndDate": null
+  },
+  {
+    "item": "data-analytics",
+    "schoolname": "Rice University",
+    "trackTitle": "Data Analytics Track",
+    "credits": null,
+    "abbreviation": "Rice",
+    "registrationMessage": "Registration is now open.",
+    "seasonYear1": null,
+    "seasonYear2": "Fall 2026",
+    "term1StartDate": null,
+    "term1EndDate": null,
+    "term2StartDate": null,
+    "term2EndDate": null
+  },
+  {
+    "item": "coding-for-data",
+    "schoolname": "Rice University",
+    "trackTitle": "Coding for Data Track",
+    "credits": null,
+    "abbreviation": "Rice",
+    "registrationMessage": "Registration is now open.",
+    "seasonYear1": null,
+    "seasonYear2": "Fall 2026",
+    "term1StartDate": null,
+    "term1EndDate": null,
+    "term2StartDate": null,
+    "term2EndDate": null
+  },
+  {
+    "item": "career-rotation",
+    "schoolname": "Rice University",
+    "trackTitle": "Career Rotation Track",
+    "credits": null,
+    "abbreviation": "Rice",
+    "registrationMessage": "Registration is now open.",
+    "seasonYear1": null,
+    "seasonYear2": "Fall 2026",
+    "term1StartDate": null,
+    "term1EndDate": null,
+    "term2StartDate": null,
+    "term2EndDate": null
+  },
+  {
+    "item": "reserve-a-seat",
+    "programName": "Rice Global Career Accelerator",
+    "registrationMessage": "Registration is now open.",
+    "phone": "(832) 658-2893",
+    "abbreviation": "Rice"
+  },
+  {
+    "item": "begin",
+    "credits": null,
+    "abbreviation": "Rice",
+    "phone": "(832) 658-2893"
+  }
+]
